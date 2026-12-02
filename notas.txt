@@ -1,1 +1,2 @@
 Notas de projeto 2
+linha 2 - Branch Funcionalidade2
