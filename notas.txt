@@ -1,4 +1,4 @@
 Notas de projeto 2
 #Linha 2 Corrigida manualmente
 linha 2 - Branch Funcionalidade1
-linha 3 - Branch Funcionalidade2 # Corrigida após o conflito de merge
+linha 3 - Branch Funcionalidade2 # Corrigida após o conflito de mergeNova alteração na branch novabranch
